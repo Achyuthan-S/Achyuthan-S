@@ -1,5 +1,5 @@
 {
-  "count": 26,
+  "count": 28,
   "orgs_line": "DeepSpeed \u00b7 NVIDIA \u00b7 vLLM",
   "repos": [
     "deepspeedai/DeepSpeed",
@@ -12,7 +12,7 @@
     {
       "name": "DeepSpeed",
       "colour": "repo",
-      "count": 12
+      "count": 14
     },
     {
       "name": "NVIDIA",
@@ -26,6 +26,18 @@
     }
   ],
   "recent": [
+    {
+      "number": 9145,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "Price affine transfer plans f"
+    },
+    {
+      "number": 9052,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "Describe a parameter held in "
+    },
     {
       "number": 9069,
       "short": "DeepSpeed",
@@ -43,18 +55,6 @@
       "short": "Megatron",
       "long": "NVIDIA/Megatron-LM",
       "msg": "overlap DP-outer grad reduction on its own stream"
-    },
-    {
-      "number": 8928,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "sum GPTBigCode shared KV grad across TP ranks"
-    },
-    {
-      "number": 8922,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "check where column-split pieces write in a shard"
     }
   ]
 }
