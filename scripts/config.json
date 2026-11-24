@@ -90,6 +90,8 @@
         "8706": "describe CodeGen fused-QKV as a block selection",
         "6973": "overlap DP-outer grad reduction on its own stream",
         "8975": "refuse conversions that don't write every element",
-        "9069": "load no-TP ZeRO-3 universal ckpt under AutoTP"
+        "9069": "load no-TP ZeRO-3 universal ckpt under AutoTP",
+        "9052": "one affine map for a multi-layout parameter",
+        "9145": "price affine transfer plans, keep the cheapest"
     }
 }

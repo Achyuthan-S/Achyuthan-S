@@ -30,13 +30,13 @@
       "number": 9145,
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
-      "msg": "Price affine transfer plans f"
+      "msg": "price affine transfer plans, keep the cheapest"
     },
     {
       "number": 9052,
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
-      "msg": "Describe a parameter held in "
+      "msg": "one affine map for a multi-layout parameter"
     },
     {
       "number": 9069,
