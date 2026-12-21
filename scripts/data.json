@@ -1,11 +1,11 @@
 {
-  "count": 28,
+  "count": 30,
   "coauthored": 1,
-  "authored": 27,
+  "authored": 29,
   "orgs_line": "DeepSpeed \u00b7 NVIDIA \u00b7 vLLM",
   "repos": [
-    "NVIDIA/Megatron-LM",
     "deepspeedai/DeepSpeed",
+    "NVIDIA/Megatron-LM",
     "vllm-project/vllm",
     "NVIDIA-NeMo/Automodel",
     "NVIDIA-NeMo/Megatron-Bridge"
@@ -14,7 +14,7 @@
     {
       "name": "DeepSpeed",
       "colour": "repo",
-      "count": 14
+      "count": 16
     },
     {
       "name": "NVIDIA",
@@ -28,6 +28,18 @@
     }
   ],
   "recent": [
+    {
+      "number": 9339,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "ZeRO-3: flatten the parameter"
+    },
+    {
+      "number": 9330,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "[checkpoint] Choose affine tr"
+    },
     {
       "number": 10156,
       "short": "Megatron",
@@ -45,18 +57,6 @@
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
       "msg": "one affine map for a multi-layout parameter"
-    },
-    {
-      "number": 9069,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "load no-TP ZeRO-3 universal ckpt under AutoTP"
-    },
-    {
-      "number": 8975,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "refuse conversions that don't write every element"
     }
   ]
 }
