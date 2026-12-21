@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/term-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/term-light.svg">
-  <img alt="Terminal session: Achyuthan Sivasankar, research assistant at NYU, 28 PRs merged upstream" src="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/term-dark.svg" width="100%">
+  <img alt="Terminal session: Achyuthan Sivasankar, research assistant at NYU, 27 PRs merged upstream, plus 1 co-authored" src="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/term-dark.svg" width="100%">
 </picture>
 
 <div align="center">
@@ -21,7 +21,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/neofetch-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/neofetch-light.svg">
-  <img alt="neofetch: Choromanska Lab NYU, 28 PRs merged upstream, 2 preprints" src="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/neofetch-dark.svg" width="100%">
+  <img alt="neofetch: Choromanska Lab NYU, 27 PRs merged upstream plus 1 co-authored, 2 preprints" src="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/neofetch-dark.svg" width="100%">
 </picture>
 
 Open to **research internships, PhD positions, and ML-systems / research-engineering roles** in efficient training, sparse MoE, and world models.
@@ -37,7 +37,7 @@ Open to **research internships, PhD positions, and ML-systems / research-enginee
 </picture>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/PRs_MERGED-28%2B-3FB950?style=for-the-badge&labelColor=0D1117" height="30" alt="28+ PRs merged" />
+  <img src="https://img.shields.io/badge/PRs_MERGED-27_%2B_1_co--authored-3FB950?style=for-the-badge&labelColor=0D1117" height="30" alt="27 PRs merged, plus 1 co-authored" />
   &nbsp;
   <img src="https://img.shields.io/badge/UPSTREAM_ORGS-4-58A6FF?style=for-the-badge&labelColor=0D1117" height="30" alt="4 upstream orgs" />
   &nbsp;
@@ -116,11 +116,23 @@ Open to **research internships, PhD positions, and ML-systems / research-enginee
 
 <img src="https://img.shields.io/badge/EVERY_MERGE-161B22?style=for-the-badge&labelColor=6B7A90" height="24" alt="EVERY MERGE" />
 
-<sub>All twenty-eight, newest first within each organisation. Twenty-six authored, plus one co-authored fix and one automated backport.</sub>
+<sub>All twenty-eight, newest first within each organisation: twenty-seven authored, plus one co-authored fix.</sub>
 
 <img src="https://img.shields.io/badge/NVIDIA-76B900" height="26" alt="NVIDIA" /> &nbsp;<sub><b>10 merged</b></sub>
 
 <table>
+  <tr>
+    <td>
+      <a href="https://github.com/NVIDIA/Megatron-LM/pull/10156"><strong>NVIDIA/Megatron-LM</strong></a><br/>
+      <sub>Lets Transformer Engine write fused weight gradients straight into the MFSDP v2 reduce-scatter buffer, removing a copy per microbatch.</sub>
+    </td>
+    <td align="center" width="150">
+      <a href="https://github.com/NVIDIA"><img src="https://img.shields.io/badge/NVIDIA-21262d?style=flat-square&logo=nvidia&logoColor=76B900&labelColor=21262d" alt="NVIDIA" height="28" /></a>
+    </td>
+    <td align="right" width="150">
+      <a href="https://github.com/NVIDIA/Megatron-LM/pull/10156"><img src="https://img.shields.io/badge/merged-%2310156-8957E5?style=flat-square&labelColor=21262d&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik01LjQ1IDUuMTU0QTQuMjUgNC4yNSAwIDAgMCA5LjI1IDcuNWgxLjM3OGEyLjI1MSAyLjI1MSAwIDEgMSAwIDEuNUg5LjI1QTUuNzM2IDUuNzM2IDAgMCAxIDUgNy45djMuMTU0YS4yNS4yNSAwIDAgMS0uNDI3LjE3N0wyLjI1NCA5LjQyN2EuMjUuMjUgMCAwIDEgMC0uMzU0bDIuMzE5LTIuMzJhLjI1LjI1IDAgMCAxIC40MjcuMTc3Wm0tLjcwNyAxLjQ0MmEyLjc1IDIuNzUgMCAwIDEgMC0zLjc5Mkw3LjI4MyAxLjA4YS4yNS4yNSAwIDAgMSAuNDI3LjE3N1Y0Ljc1QTQuMjUgNC4yNSAwIDAgMSAxMS43NSA5aDEuMzc4YTIuMjUxIDIuMjUxIDAgMSAwIDAtMS41SDExLjc1QTUuNzM2IDUuNzM2IDAgMCAwIDcuOSA1SDUuNzQzWk0zLjU2IDcuMjVhLjI1LjI1IDAgMCAwLS40MjctLjE3N0wuODE0IDkuMzIzYS4yNS4yNSAwIDAgMCAwIC4zNTRsMi4zMTkgMi4zMmEuMjUuMjUgMCAwIDAgLjQyNy0uMTc3VjcuMjVaTTYuNSAxMC43NWEuMjUuMjUgMCAwIDAtLjQyNy0uMTc3bC0yLjMyIDIuMzE5YS4yNS4yNSAwIDAgMCAwIC4zNTRsMi4zMiAyLjMxOWEuMjUuMjUgMCAwIDAgLjQyNy0uMTc3di00LjQ4NloiLz48L3N2Zz4=" alt="merged #10156" height="28" /></a>
+    </td>
+  </tr>
   <tr>
     <td>
       <a href="https://github.com/NVIDIA/Megatron-LM/pull/6973"><strong>NVIDIA/Megatron-LM</strong></a><br/>
@@ -219,20 +231,8 @@ Open to **research internships, PhD positions, and ML-systems / research-enginee
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/NVIDIA-NeMo/Automodel/pull/2709"><strong>NVIDIA-NeMo/Automodel</strong></a><br/>
-      <sub>Cherry-picks #2601 into <code>r0.5.0</code> &mdash; <b>automated backport</b>, opened by the release bot</sub>
-    </td>
-    <td align="center" width="150">
-      <a href="https://github.com/NVIDIA"><img src="https://img.shields.io/badge/NVIDIA-21262d?style=flat-square&logo=nvidia&logoColor=76B900&labelColor=21262d" alt="NVIDIA" height="28" /></a>
-    </td>
-    <td align="right" width="150">
-      <a href="https://github.com/NVIDIA-NeMo/Automodel/pull/2709"><img src="https://img.shields.io/badge/merged-%232709-8957E5?style=flat-square&labelColor=21262d&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik01LjQ1IDUuMTU0QTQuMjUgNC4yNSAwIDAgMCA5LjI1IDcuNWgxLjM3OGEyLjI1MSAyLjI1MSAwIDEgMSAwIDEuNUg5LjI1QTUuNzM2IDUuNzM2IDAgMCAxIDUgNy45djMuMTU0YS4yNS4yNSAwIDAgMS0uNDI3LjE3N0wyLjI1NCA5LjQyN2EuMjUuMjUgMCAwIDEgMC0uMzU0bDIuMzE5LTIuMzJhLjI1LjI1IDAgMCAxIC40MjcuMTc3Wm0tLjcwNyAxLjQ0MmEyLjc1IDIuNzUgMCAwIDEgMC0zLjc5Mkw3LjI4MyAxLjA4YS4yNS4yNSAwIDAgMSAuNDI3LjE3N1Y0Ljc1QTQuMjUgNC4yNSAwIDAgMSAxMS43NSA5aDEuMzc4YTIuMjUxIDIuMjUxIDAgMSAwIDAtMS41SDExLjc1QTUuNzM2IDUuNzM2IDAgMCAwIDcuOSA1SDUuNzQzWk0zLjU2IDcuMjVhLjI1LjI1IDAgMCAwLS40MjctLjE3N0wuODE0IDkuMzIzYS4yNS4yNSAwIDAgMCAwIC4zNTRsMi4zMTkgMi4zMmEuMjUuMjUgMCAwIDAgLjQyNy0uMTc3VjcuMjVaTTYuNSAxMC43NWEuMjUuMjUgMCAwIDAtLjQyNy0uMTc3bC0yLjMyIDIuMzE5YS4yNS4yNSAwIDAgMCAwIC4zNTRsMi4zMiAyLjMxOWEuMjUuMjUgMCAwIDAgLjQyNy0uMTc3di00LjQ4NloiLz48L3N2Zz4=" alt="merged #2709" height="28" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td>
       <a href="https://github.com/NVIDIA-NeMo/Automodel/pull/2601"><strong>NVIDIA-NeMo/Automodel</strong></a><br/>
-      <sub>Re-ties <code>lm_head</code> to the active <code>embed_tokens</code> on the Gemma4 MoE path</sub>
+      <sub>Re-ties <code>lm_head</code> to the active <code>embed_tokens</code> on the Gemma4 MoE path (backported to <code>r0.5.0</code> by the release bot as #2709)</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/NVIDIA"><img src="https://img.shields.io/badge/NVIDIA-21262d?style=flat-square&logo=nvidia&logoColor=76B900&labelColor=21262d" alt="NVIDIA" height="28" /></a>

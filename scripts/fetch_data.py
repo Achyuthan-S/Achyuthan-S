@@ -85,6 +85,8 @@ def main():
 
     data = dict(
         count=len(prs),
+        coauthored=sum(1 for ex in CFG["include_extra"] if ex.get("coauthored")),
+        authored=len(prs) - sum(1 for ex in CFG["include_extra"] if ex.get("coauthored")),
         orgs_line=" · ".join(o["name"] for o in by_org[:3]),
         repos=repos[:5],
         by_org=by_org,

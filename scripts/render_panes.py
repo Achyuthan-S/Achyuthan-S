@@ -174,7 +174,7 @@ def hero(t):
     ls += [("gap",),
            ("cmd", "git log --merged --upstream --oneline | wc -l"),
            ("spin",),
-           ("out", [(str(DATA["count"]), "num"), ("  and counting", "out")]),
+           ("out", [(str(DATA.get("authored", DATA["count"])), "num"), (f"  merged, plus {DATA.get('coauthored', 0)} co-authored", "out")]),
            ("gap",), ("prompt",)]
     return render(ls, "achyuthan@nyu — zsh", t, "h", HERO_W)
 
@@ -209,7 +209,7 @@ def neofetch(t):
             ("Role", "research assistant"),
             ("Kernel", "sparse routing · world models · LiDAR"),
             ("Upstream", DATA["orgs_line"] + " · NeMo"),
-            ("Merged", f"{DATA['count']} PRs and counting"),
+            ("Merged", f"{DATA.get('authored', DATA['count'])} PRs, plus {DATA.get('coauthored', 0)} co-authored"),
             ("Preprints", "2 (sole author)"),
             ("Languages", "Python · C/C++ · Go"),
             ("Stack", "PyTorch · HuggingFace · Docker · AWS"),

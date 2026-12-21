@@ -1,12 +1,14 @@
 {
-  "count": 32,
+  "count": 28,
+  "coauthored": 1,
+  "authored": 27,
   "orgs_line": "DeepSpeed \u00b7 NVIDIA \u00b7 vLLM",
   "repos": [
     "NVIDIA/Megatron-LM",
-    "moe-specialization/moe-spec",
     "deepspeedai/DeepSpeed",
     "vllm-project/vllm",
-    "NVIDIA-NeMo/Automodel"
+    "NVIDIA-NeMo/Automodel",
+    "NVIDIA-NeMo/Megatron-Bridge"
   ],
   "by_org": [
     {
@@ -17,17 +19,12 @@
     {
       "name": "NVIDIA",
       "colour": "sign",
-      "count": 11
+      "count": 10
     },
     {
       "name": "vLLM",
       "colour": "path",
       "count": 4
-    },
-    {
-      "name": "moe-specialization",
-      "colour": "out",
-      "count": 3
     }
   ],
   "recent": [
@@ -36,12 +33,6 @@
       "short": "Megatron",
       "long": "NVIDIA/Megatron-LM",
       "msg": "MFSDP v2: write TE fused wgra"
-    },
-    {
-      "number": 3,
-      "short": "moe-spec",
-      "long": "moe-specialization/moe-spec",
-      "msg": "Add Oct 28 run results"
     },
     {
       "number": 9145,
@@ -60,6 +51,12 @@
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
       "msg": "load no-TP ZeRO-3 universal ckpt under AutoTP"
+    },
+    {
+      "number": 8975,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "refuse conversions that don't write every element"
     }
   ]
 }
