@@ -90,6 +90,12 @@
         "8975": "refuse conversions that don't write every element",
         "9069": "load no-TP ZeRO-3 universal ckpt under AutoTP",
         "9052": "one affine map for a multi-layout parameter",
-        "9145": "price affine transfer plans, keep the cheapest"
+        "9145": "price affine transfer plans, keep the cheapest",
+        "10156": "TE fused wgrads into the reduce-scatter buffer",
+        "9330": "pick affine holders by time, keep the cheapest",
+        "9339": "flatten ZeRO-3 partitions on the accelerator",
+        "9326": "count every TP rank's shards in the grad norm",
+        "9365": "read a persistent ZeRO-3 param from its copy",
+        "9176": "compare an engine's own positions, not ids"
     }
 }

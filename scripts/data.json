@@ -1,7 +1,7 @@
 {
-  "count": 30,
+  "count": 33,
   "coauthored": 1,
-  "authored": 29,
+  "authored": 32,
   "orgs_line": "DeepSpeed \u00b7 NVIDIA \u00b7 vLLM",
   "repos": [
     "deepspeedai/DeepSpeed",
@@ -14,7 +14,7 @@
     {
       "name": "DeepSpeed",
       "colour": "repo",
-      "count": 16
+      "count": 19
     },
     {
       "name": "NVIDIA",
@@ -29,34 +29,34 @@
   ],
   "recent": [
     {
+      "number": 9176,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "compare an engine's own positions, not ids"
+    },
+    {
+      "number": 9365,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "read a persistent ZeRO-3 param from its copy"
+    },
+    {
+      "number": 9326,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "count every TP rank's shards in the grad norm"
+    },
+    {
       "number": 9339,
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
-      "msg": "ZeRO-3: flatten the parameter"
+      "msg": "flatten ZeRO-3 partitions on the accelerator"
     },
     {
       "number": 9330,
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
-      "msg": "[checkpoint] Choose affine tr"
-    },
-    {
-      "number": 10156,
-      "short": "Megatron",
-      "long": "NVIDIA/Megatron-LM",
-      "msg": "MFSDP v2: write TE fused wgra"
-    },
-    {
-      "number": 9145,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "price affine transfer plans, keep the cheapest"
-    },
-    {
-      "number": 9052,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "one affine map for a multi-layout parameter"
+      "msg": "pick affine holders by time, keep the cheapest"
     }
   ]
 }
