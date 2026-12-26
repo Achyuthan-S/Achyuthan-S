@@ -1,7 +1,7 @@
 {
-  "count": 33,
+  "count": 36,
   "coauthored": 1,
-  "authored": 32,
+  "authored": 35,
   "orgs_line": "DeepSpeed \u00b7 NVIDIA \u00b7 vLLM",
   "repos": [
     "deepspeedai/DeepSpeed",
@@ -14,7 +14,7 @@
     {
       "name": "DeepSpeed",
       "colour": "repo",
-      "count": 19
+      "count": 22
     },
     {
       "name": "NVIDIA",
@@ -29,6 +29,24 @@
   ],
   "recent": [
     {
+      "number": 9394,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "keep ZenFlow ZeRO-3 alive on a new selection"
+    },
+    {
+      "number": 9367,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "report a hung distributed test as a failure"
+    },
+    {
+      "number": 9393,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "write ZenFlow updates to the right params"
+    },
+    {
       "number": 9176,
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
@@ -39,24 +57,6 @@
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
       "msg": "read a persistent ZeRO-3 param from its copy"
-    },
-    {
-      "number": 9326,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "count every TP rank's shards in the grad norm"
-    },
-    {
-      "number": 9339,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "flatten ZeRO-3 partitions on the accelerator"
-    },
-    {
-      "number": 9330,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "pick affine holders by time, keep the cheapest"
     }
   ]
 }

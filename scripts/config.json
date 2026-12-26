@@ -64,6 +64,9 @@
         "scikit-learn/scikit-learn": "sklearn"
     },
     "msg_override": {
+        "9394": "keep ZenFlow ZeRO-3 alive on a new selection",
+        "9367": "report a hung distributed test as a failure",
+        "9393": "write ZenFlow updates to the right params",
         "49226": "disable cross-layer KV blocks under quant",
         "5743": "HSDP deferred DP-outer grad reduction",
         "2998": "single tie_word_embeddings guard",
