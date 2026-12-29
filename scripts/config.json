@@ -64,6 +64,10 @@
         "scikit-learn/scikit-learn": "sklearn"
     },
     "msg_override": {
+        "9407": "map AutoEP experts' fp32 master and states",
+        "9406": "price how a transfer runs, not just what",
+        "9304": "sync a rollout copy of ZeRO weights per step",
+        "9395": "fix three affine spec points, check extract",
         "9394": "keep ZenFlow ZeRO-3 alive on a new selection",
         "9367": "report a hung distributed test as a failure",
         "9393": "write ZenFlow updates to the right params",

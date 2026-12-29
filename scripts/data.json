@@ -1,7 +1,7 @@
 {
-  "count": 39,
+  "count": 40,
   "coauthored": 1,
-  "authored": 38,
+  "authored": 39,
   "orgs_line": "DeepSpeed \u00b7 NVIDIA \u00b7 vLLM",
   "repos": [
     "deepspeedai/DeepSpeed",
@@ -14,7 +14,7 @@
     {
       "name": "DeepSpeed",
       "colour": "repo",
-      "count": 25
+      "count": 26
     },
     {
       "name": "NVIDIA",
@@ -29,34 +29,34 @@
   ],
   "recent": [
     {
+      "number": 9407,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "map AutoEP experts' fp32 master and states"
+    },
+    {
       "number": 9406,
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
-      "msg": "[AffineIR] Price prepared, fu"
+      "msg": "price how a transfer runs, not just what"
     },
     {
       "number": 9304,
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
-      "msg": "[rollout] Affine weight sync "
+      "msg": "sync a rollout copy of ZeRO weights per step"
     },
     {
       "number": 9395,
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
-      "msg": "[AffineIR] Correct three poin"
+      "msg": "fix three affine spec points, check extract"
     },
     {
       "number": 9394,
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
       "msg": "keep ZenFlow ZeRO-3 alive on a new selection"
-    },
-    {
-      "number": 9367,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "report a hung distributed test as a failure"
     }
   ]
 }
