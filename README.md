@@ -8,13 +8,15 @@ M.S. Computer Science student at New York University, graduating in May 2027. I 
 
 ## The question I work on
 
-**When is a learned decision worth its cost?** I ask this of training systems and of world models, which predict what happens next.
-
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-light.svg">
-  <img alt="Diagram: the question, when is a learned decision worth its cost, leads to two sides. Systems: which way of moving a model's weights is fastest, with nothing corrupted? Proof: a relay is 1.3 to 3.4 times faster than sending directly. World models: what must a model remember, and when does more computation help? Proof: on 3 of 9 tasks, stopping early was better." src="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-light.svg" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-v2-light.svg">
+  <img alt="When is a learned decision worth its cost? The question leads to two sides. Systems: which way of moving weights is fastest, with nothing corrupted? A relay is 1.3 to 3.4 times faster than sending directly. World models: what must a model remember, and when does more computation help? On 3 of 9 tasks, stopping early was better." src="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-v2-light.svg" width="560">
 </picture>
+</p>
+
+I ask this of training systems and of world models, which predict what happens next.
 
 ## What I'm doing now
 

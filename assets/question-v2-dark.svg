@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 502" width="720" height="502" role="img" aria-labelledby="t d">
+<title id="t">When is a learned decision worth its cost?</title><desc id="d">The question leads to two sides. Systems: which way of moving weights is fastest, with nothing corrupted? A relay is 1.3 to 3.4 times faster than sending directly. World models: what must a model remember, and when does more computation help? On 3 of 9 tasks, stopping early was better.</desc>
+<g text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="360" y="44" font-family="Georgia,'Times New Roman',serif" font-size="42" fill="#F0F6FC">When is a learned decision</text>
+<text x="360" y="94" font-family="Georgia,'Times New Roman',serif" font-size="42" fill="#F0F6FC">worth its cost?</text>
+<path d="M360 122 C360 164 176 134 176 184" fill="none" stroke="#656C76" stroke-width="2" stroke-linecap="round"/>
+<path d="M168 176 L176 186 L184 176" fill="none" stroke="#656C76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="176" y="226" font-size="30" font-weight="600" fill="#F0F6FC">Systems</text>
+<text x="176" y="266" font-size="27" fill="#9198A1">Which way of moving</text>
+<text x="176" y="301" font-size="27" fill="#9198A1">weights is fastest, with</text>
+<text x="176" y="336" font-size="27" fill="#9198A1">nothing corrupted?</text>
+<text x="176" y="418" font-size="54" font-weight="600" letter-spacing="-1" fill="#5CCFBB">1.3 to 3.4×</text>
+<text x="176" y="458" font-size="27" fill="#F0F6FC">faster with a relay</text>
+<text x="176" y="493" font-size="27" fill="#F0F6FC">than sending directly</text>
+<path d="M360 122 C360 164 544 134 544 184" fill="none" stroke="#656C76" stroke-width="2" stroke-linecap="round"/>
+<path d="M536 176 L544 186 L552 176" fill="none" stroke="#656C76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="544" y="226" font-size="30" font-weight="600" fill="#F0F6FC">World models</text>
+<text x="544" y="266" font-size="27" fill="#9198A1">What must a model</text>
+<text x="544" y="301" font-size="27" fill="#9198A1">remember, and when does</text>
+<text x="544" y="336" font-size="27" fill="#9198A1">more computation help?</text>
+<text x="544" y="418" font-size="54" font-weight="600" letter-spacing="-1" fill="#5CCFBB">3 of 9</text>
+<text x="544" y="458" font-size="27" fill="#F0F6FC">tasks where stopping</text>
+<text x="544" y="493" font-size="27" fill="#F0F6FC">early was better</text>
+</g></svg>
