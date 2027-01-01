@@ -9,9 +9,9 @@ M.S. Computer Science student at New York University, graduating in May 2027. I 
 <p align="center">
 <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAchyuthan-S+org%3Adeepspeedai+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3Avllm-project&type=pullrequests">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/projects-v2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/projects-v2-light.svg">
-  <img alt="My code is merged into NVIDIA Megatron-LM and NeMo, DeepSpeed, and vLLM. Opens the live list on GitHub." src="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/projects-v2-light.svg" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/projects-v3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/projects-v3-light.svg">
+  <img alt="My code is merged into NVIDIA Megatron-LM and NeMo (gradient exchange), DeepSpeed (weight transfer) and vLLM (cache bug fix). Opens the live list on GitHub." src="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/projects-v3-light.svg" width="378">
 </picture>
 </a>
 </p>
