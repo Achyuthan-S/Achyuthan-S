@@ -6,6 +6,8 @@ M.S. Computer Science student at New York University, graduating in May 2027. I 
 
 **Now:** faster weight updates in DeepSpeed, and LiDAR world models. **So far:** 43 merged pull requests, two sole-author preprints.
 
+I wrote most of DeepSpeed's layout-map specification and am the listed maintenance contact for most weight-transfer features. From September to December 2026, I had its fourth-most merged commits (29).
+
 <p align="center">
 <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAchyuthan-S+org%3Adeepspeedai+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3Avllm-project&type=pullrequests">
 <picture>
@@ -26,36 +28,33 @@ M.S. Computer Science student at New York University, graduating in May 2027. I 
 </picture>
 </p>
 
-I ask this of training systems and of world models, which predict what happens next.
-
 ## What I'm doing now
 
-- **Faster weight updates for reinforcement learning in DeepSpeed,** a training library. I lead [RFC #9026](https://github.com/deepspeedai/DeepSpeed/issues/9026), the proposal for this, for the engine Prof. Minjia Zhang's group (UIUC) is building. Next: a cost model to choose how to send weights ([#9469](https://github.com/deepspeedai/DeepSpeed/pull/9469), open).
-- **World models from unlabeled LiDAR** (laser scans), with Dr. Haoran Zhu in Prof. Anna Choromanska's lab.
+- **Faster weight updates for reinforcement learning in DeepSpeed,** a training library. I lead [RFC #9026](https://github.com/deepspeedai/DeepSpeed/issues/9026), the proposal for this. Next: a cost model choosing how to send weights ([#9469](https://github.com/deepspeedai/DeepSpeed/pull/9469), open).
+- **World models from unlabeled LiDAR:** predicting a scene's future from laser scans, with Dr. Haoran Zhu in Prof. Anna Choromanska's lab.
 
 ## What I'm good at
 
 ### Finding bugs that give no error
 
+- **A check for silent corruption** ([RFC #9430](https://github.com/deepspeedai/DeepSpeed/issues/9430), [#9475](https://github.com/deepspeedai/DeepSpeed/pull/9475), open). Weights can silently turn wrong during training. In CPU tests, my check caught all 3,033 injected faults, and DeepSpeed committer Guokai Ma supports the direction.
 - **A model that trained wrongly** ([#8928](https://github.com/deepspeedai/DeepSpeed/pull/8928)). DeepSpeed never added up GPTBigCode's shared gradient across GPUs. I found, reported and fixed it.
-- **Saved models that converted wrongly** ([#8975](https://github.com/deepspeedai/DeepSpeed/pull/8975)). 671 of 2,334 randomly damaged layout maps silently gave a wrong tensor. After my check, none do.
-- **A corrupted cache in vLLM** ([#49226](https://github.com/vllm-project/vllm/pull/49226)). Offloading silently overwrote a compressed KV cache (a model's working memory). I moved those models to a safe layout.
+- **A corrupted cache in vLLM** ([#49226](https://github.com/vllm-project/vllm/pull/49226)). Offloading silently overwrote a compressed KV cache (a model's working memory). I fixed it.
 
 ### Making training and weight transfer faster
 
-- **A relay between machines** ([#9446](https://github.com/deepspeedai/DeepSpeed/pull/9446)). Weights could cross the network once per GPU; now they cross once per machine. Built on Dezhen Lu's two-stage design, it is 1.3 to 3.4 times faster between two four-A100 machines.
-- **A cost model for transfers** ([#9145](https://github.com/deepspeedai/DeepSpeed/pull/9145)). The default plan was up to 76% slower than the fastest; my model's choice was within 1.4% in all ten tests. Its time estimates were up to 62% off.
-- **One less copy in NVIDIA Megatron-LM** ([#10156](https://github.com/NVIDIA/Megatron-LM/pull/10156)). Gradients now go straight into the send buffer. I designed and implemented it; the maintainer refactored parts and reworked the tests.
+- **A relay between machines** ([#9446](https://github.com/deepspeedai/DeepSpeed/pull/9446)). Weights could cross the network once per GPU; with this relay, once per machine. Built on Dezhen Lu's two-stage design, it is 1.3 to 3.4 times faster between two four-A100 machines.
+- **A cost model for transfers** ([#9145](https://github.com/deepspeedai/DeepSpeed/pull/9145)). The default plan was up to 76% slower than the fastest; my model's choice was within 1.4% in all ten tests. Its first time estimates were up to 62% off; in the next version ([#9406](https://github.com/deepspeedai/DeepSpeed/pull/9406)), 44 of 50 estimates on moves it wasn't fitted to were within 20%.
+- **One less copy in NVIDIA Megatron-LM** ([#10156](https://github.com/NVIDIA/Megatron-LM/pull/10156)). Gradients go straight into the send buffer. I designed and implemented it; the maintainer refactored parts and reworked the tests.
 
 ### Building things other people use
 
 - **A map of how a model is split** ([#8385](https://github.com/deepspeedai/DeepSpeed/pull/8385)). Nothing recorded where each piece sat, so some models couldn't change GPU count. I built that format on Guokai Ma's proposal ([#8230](https://github.com/deepspeedai/DeepSpeed/issues/8230)); others have merged 26 pull requests on top.
-- **A safe DeepSpeed import** ([#8078](https://github.com/deepspeedai/DeepSpeed/pull/8078)). Importing it started the GPU driver, breaking programs that later fork. I removed the three causes.
 
 ## Preprints and current paper
 
 - **Does Depth Survive Composition, and Can a Router Use It? Adaptive Compute in Latent World Models.** Sole author. [arXiv:2607.10203](https://arxiv.org/abs/2607.10203)<br>
-  On 3 of 9 control tasks, stopping early beat full depth on every seed. Choosing depth with hindsight cut error by 10 to 37%, but none of my three trained routers captured that.
+  On 3 of 9 control tasks, stopping early beat full depth on every seed. Choosing depth with hindsight cut error by 10 to 37%; none of my three trained routers captured that.
 - **Learned Structure Shows Up Earlier in the Task's Own Basis: A Controlled Look at a Synchronisation Precursor in Grokking.** Sole author. [arXiv:2606.12966](https://arxiv.org/abs/2606.12966)<br>
   In all 60 networks, structure crossed a fixed threshold first in the task's own basis. That timing is only weakly related to when a model suddenly generalizes (ρ = 0.18).
 - **World models from unlabeled LiDAR.** Co-first author, in preparation.<br>
@@ -63,9 +62,9 @@ I ask this of training systems and of world models, which predict what happens n
 
 ## Also
 
-- **Hackathon** (AWS Trainium, October 2026): I changed only the checker's feedback to an AI agent; its solved runs went from 0 of 15 to 16 of 17 on a single-tile task.
+- **Hackathon** (AWS Trainium, October 2026): an AI agent went from 0 of 15 to 16 of 17 solved runs on a single-tile task after I changed only the checker's feedback.
 - **Internship** (IISc, summer 2024): graph neural network routing on mesh networks of over 1,000 nodes.
-- **Teaching:** assistant for graduate Introduction to Java, NYU.
+- **Teaching:** graduate Introduction to Java assistant, NYU.
 - **Reviewing:** NeurIPS 2026 workshops NeurReps and World Models in Physical AI.
 
 <details>
@@ -96,7 +95,7 @@ A *shard* is the part of a model that one GPU holds. A *layout map* records wher
 - [#9145](https://github.com/deepspeedai/DeepSpeed/pull/9145) (Nov 23). Adds the first cost model, which estimates transfer times to rank plans before running them.
 - [#9052](https://github.com/deepspeedai/DeepSpeed/pull/9052) (Nov 23). Merges several layouts of one weight into a single map, so a transfer can read from any of them.
 - [#9069](https://github.com/deepspeedai/DeepSpeed/pull/9069) (Nov 17). Fixes resuming a split model under ZeRO-3 from a checkpoint that was saved without splitting.
-- [#8975](https://github.com/deepspeedai/DeepSpeed/pull/8975) (Nov 5). Checks that a conversion writes every element exactly once, so damaged maps no longer give wrong tensors silently.
+- [#8975](https://github.com/deepspeedai/DeepSpeed/pull/8975) (Nov 5). Checks every conversion, so none of 2,334 randomly damaged maps converts to a wrong tensor silently; before, 671 did.
 - [#8928](https://github.com/deepspeedai/DeepSpeed/pull/8928) (Oct 30). Adds up GPTBigCode's shared gradient across GPUs; without this, the model trained wrongly with no error.
 - [#8922](https://github.com/deepspeedai/DeepSpeed/pull/8922) (Oct 29). Catches two pieces writing to the same columns of a shard, which earlier checks missed.
 - [#8857](https://github.com/deepspeedai/DeepSpeed/pull/8857) (Oct 21). Fixes a crash when splitting Yuan models with an output bias, and keeps that bias whole on every GPU.
