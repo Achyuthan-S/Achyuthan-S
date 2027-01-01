@@ -64,6 +64,10 @@
         "scikit-learn/scikit-learn": "sklearn"
     },
     "msg_override": {
+        "9446": "send each element once per node, via a relay",
+        "9431": "configure affine transfer for rollout sync",
+        "9458": "refuse a ZenFlow engine's transposed storage",
+        "9203": "add a public restart_trace() to ZeRO-3",
         "9407": "map AutoEP experts' fp32 master and states",
         "9406": "price how a transfer runs, not just what",
         "9304": "sync a rollout copy of ZeRO weights per step",

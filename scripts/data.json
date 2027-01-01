@@ -1,7 +1,7 @@
 {
-  "count": 40,
+  "count": 44,
   "coauthored": 1,
-  "authored": 39,
+  "authored": 43,
   "orgs_line": "DeepSpeed \u00b7 NVIDIA \u00b7 vLLM",
   "repos": [
     "deepspeedai/DeepSpeed",
@@ -14,7 +14,7 @@
     {
       "name": "DeepSpeed",
       "colour": "repo",
-      "count": 26
+      "count": 30
     },
     {
       "name": "NVIDIA",
@@ -29,34 +29,34 @@
   ],
   "recent": [
     {
+      "number": 9446,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "send each element once per node, via a relay"
+    },
+    {
+      "number": 9431,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "configure affine transfer for rollout sync"
+    },
+    {
+      "number": 9458,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "refuse a ZenFlow engine's transposed storage"
+    },
+    {
+      "number": 9203,
+      "short": "DeepSpeed",
+      "long": "deepspeedai/DeepSpeed",
+      "msg": "add a public restart_trace() to ZeRO-3"
+    },
+    {
       "number": 9407,
       "short": "DeepSpeed",
       "long": "deepspeedai/DeepSpeed",
       "msg": "map AutoEP experts' fp32 master and states"
-    },
-    {
-      "number": 9406,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "price how a transfer runs, not just what"
-    },
-    {
-      "number": 9304,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "sync a rollout copy of ZeRO weights per step"
-    },
-    {
-      "number": 9395,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "fix three affine spec points, check extract"
-    },
-    {
-      "number": 9394,
-      "short": "DeepSpeed",
-      "long": "deepspeedai/DeepSpeed",
-      "msg": "keep ZenFlow ZeRO-3 alive on a new selection"
     }
   ]
 }
