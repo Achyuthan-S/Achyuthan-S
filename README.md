@@ -4,7 +4,7 @@ M.S. Computer Science student at New York University, graduating in May 2027. I 
 
 [Website](https://achyuthan-s.github.io) · [Email](mailto:as21154@nyu.edu) · [LinkedIn](https://www.linkedin.com/in/achyuthan-sivasankar-b0814b221)
 
-**Now:** faster weight updates in DeepSpeed, and LiDAR world models. **So far:** 43 merged pull requests, two sole-author papers. Others' ideas are credited by name.
+**Now:** faster weight updates in DeepSpeed, and LiDAR world models. **So far:** 43 merged pull requests, two sole-author preprints.
 
 <p align="center">
 <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAchyuthan-S+org%3Adeepspeedai+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3Avllm-project&type=pullrequests">
@@ -20,9 +20,9 @@ M.S. Computer Science student at New York University, graduating in May 2027. I 
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-v2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-v2-light.svg">
-  <img alt="When is a learned decision worth its cost? The question leads to two sides. Systems: which way of moving weights is fastest, with nothing corrupted? A relay is 1.3 to 3.4 times faster than sending directly. World models: what must a model remember, and when does more computation help? On 3 of 9 tasks, stopping early was better." src="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-v2-light.svg" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-v3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-v3-light.svg">
+  <img alt="When is a learned decision worth its cost? The question leads to two sides. Systems: which way of moving weights is fastest, with nothing corrupted? Within 1.4% of the fastest way, picked by my cost model in all ten tests. World models: what must a model remember, and when does more computation help? 10 to 37% less error was possible, but my three trained routers missed it." src="https://raw.githubusercontent.com/Achyuthan-S/Achyuthan-S/main/assets/question-v3-light.svg" width="560">
 </picture>
 </p>
 
@@ -30,7 +30,7 @@ I ask this of training systems and of world models, which predict what happens n
 
 ## What I'm doing now
 
-- **Faster weight updates for reinforcement learning in DeepSpeed,** a training library. I lead [the design](https://github.com/deepspeedai/DeepSpeed/issues/9026), for the engine Prof. Minjia Zhang's group (UIUC) is building. Next: a cost model to choose how to send weights ([#9469](https://github.com/deepspeedai/DeepSpeed/pull/9469), open).
+- **Faster weight updates for reinforcement learning in DeepSpeed,** a training library. I lead [RFC #9026](https://github.com/deepspeedai/DeepSpeed/issues/9026), the proposal for this, for the engine Prof. Minjia Zhang's group (UIUC) is building. Next: a cost model to choose how to send weights ([#9469](https://github.com/deepspeedai/DeepSpeed/pull/9469), open).
 - **World models from unlabeled LiDAR** (laser scans), with Dr. Haoran Zhu in Prof. Anna Choromanska's lab.
 
 ## What I'm good at
@@ -45,14 +45,14 @@ I ask this of training systems and of world models, which predict what happens n
 
 - **A relay between machines** ([#9446](https://github.com/deepspeedai/DeepSpeed/pull/9446)). Weights could cross the network once per GPU; now they cross once per machine. Built on Dezhen Lu's two-stage design, it is 1.3 to 3.4 times faster between two four-A100 machines.
 - **A cost model for transfers** ([#9145](https://github.com/deepspeedai/DeepSpeed/pull/9145)). The default plan was up to 76% slower than the fastest; my model's choice was within 1.4% in all ten tests. Its time estimates were up to 62% off.
-- **One less copy in NVIDIA Megatron-LM** ([#10156](https://github.com/NVIDIA/Megatron-LM/pull/10156)). Gradients now go straight into the send buffer. I designed and implemented it; maintainer Jingyue Wu refactored parts and reworked the tests.
+- **One less copy in NVIDIA Megatron-LM** ([#10156](https://github.com/NVIDIA/Megatron-LM/pull/10156)). Gradients now go straight into the send buffer. I designed and implemented it; the maintainer refactored parts and reworked the tests.
 
 ### Building things other people use
 
 - **A map of how a model is split** ([#8385](https://github.com/deepspeedai/DeepSpeed/pull/8385)). Nothing recorded where each piece sat, so some models couldn't change GPU count. I built that format on Guokai Ma's proposal ([#8230](https://github.com/deepspeedai/DeepSpeed/issues/8230)); others have merged 26 pull requests on top.
 - **A safe DeepSpeed import** ([#8078](https://github.com/deepspeedai/DeepSpeed/pull/8078)). Importing it started the GPU driver, breaking programs that later fork. I removed the three causes.
 
-## Papers
+## Preprints and current paper
 
 - **Does Depth Survive Composition, and Can a Router Use It? Adaptive Compute in Latent World Models.** Sole author. [arXiv:2607.10203](https://arxiv.org/abs/2607.10203)<br>
   On 3 of 9 control tasks, stopping early beat full depth on every seed. Choosing depth with hindsight cut error by 10 to 37%, but none of my three trained routers captured that.
@@ -110,7 +110,7 @@ A *shard* is the part of a model that one GPU holds. A *layout map* records wher
 
 ### NVIDIA Megatron-LM (4)
 
-- [#10156](https://github.com/NVIDIA/Megatron-LM/pull/10156) (Dec 7). Writes gradients straight into the send buffer, removing one copy per microbatch; maintainer Jingyue Wu refactored parts and reworked tests.
+- [#10156](https://github.com/NVIDIA/Megatron-LM/pull/10156) (Dec 7). Writes gradients straight into the send buffer, removing one copy per microbatch; the maintainer refactored parts and reworked tests.
 - [#6973](https://github.com/NVIDIA/Megatron-LM/pull/6973) (Nov 1). Overlaps two gradient exchanges so that one need not wait for the other; most commits are Jingyue Wu's.
 - [#5972](https://github.com/NVIDIA/Megatron-LM/pull/5972) (Aug 15). Extends #5743 by also splitting the optimizer across the outer groups of GPUs; co-authored with Jingyue Wu.
 - [#5743](https://github.com/NVIDIA/Megatron-LM/pull/5743) (Jul 20). Delays the gradient exchange between outer groups of GPUs until a step's last microbatch.
