@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 552" width="720" height="552" role="img" aria-labelledby="t d">
+<title id="t">When is a learned decision worth its cost?</title><desc id="d">Two arrows leave the question. Systems: which way of moving a model's weights is fastest, with nothing corrupted? Proof: a relay is 1.3 to 3.4 times faster than sending directly. World models: what must a model remember, and when does more computation help? Proof: on 3 of 9 tasks, stopping early was better.</desc>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="120" y="2" width="480" height="108" rx="12" fill="#0D1117" stroke="#F0F6FC" stroke-width="2.5"/>
+<text x="360" y="47" text-anchor="middle" font-size="32" font-weight="700" fill="#F0F6FC">When is a learned decision</text>
+<text x="360" y="87" text-anchor="middle" font-size="32" font-weight="700" fill="#F0F6FC">worth its cost?</text>
+<path d="M250 112 L177 160" stroke="#79C0FF" stroke-width="3.5" fill="none"/>
+<polygon points="167.0,166.6 186.9,165.0 176.4,148.9" fill="#79C0FF"/>
+<rect x="2" y="176" width="350" height="374" rx="12" fill="#161B22" stroke="#3D444D" stroke-width="2"/>
+<text x="24" y="222" font-size="31" font-weight="700" fill="#79C0FF">Systems</text>
+<text x="24" y="264" font-size="28" fill="#F0F6FC">Which way of moving a</text>
+<text x="24" y="298" font-size="28" fill="#F0F6FC">model’s weights is</text>
+<text x="24" y="332" font-size="28" fill="#F0F6FC">fastest, with nothing</text>
+<text x="24" y="366" font-size="28" fill="#F0F6FC">corrupted?</text>
+<line x1="24" y1="389" x2="330" y2="389" stroke="#3D444D" stroke-width="2"/>
+<text x="24" y="424" font-size="26" font-weight="700" fill="#9198A1">Proof</text>
+<text x="24" y="459" font-size="28" font-weight="600" fill="#F0F6FC">A relay is 1.3 to 3.4</text>
+<text x="24" y="492" font-size="28" font-weight="600" fill="#F0F6FC">times faster than</text>
+<text x="24" y="525" font-size="28" font-weight="600" fill="#F0F6FC">sending directly</text>
+<path d="M470 112 L543 160" stroke="#FFB77C" stroke-width="3.5" fill="none"/>
+<polygon points="553.0,166.6 543.6,148.9 533.1,165.0" fill="#FFB77C"/>
+<rect x="368" y="176" width="350" height="374" rx="12" fill="#161B22" stroke="#3D444D" stroke-width="2"/>
+<text x="390" y="222" font-size="31" font-weight="700" fill="#FFB77C">World models</text>
+<text x="390" y="264" font-size="28" fill="#F0F6FC">What must a model</text>
+<text x="390" y="298" font-size="28" fill="#F0F6FC">remember, and when</text>
+<text x="390" y="332" font-size="28" fill="#F0F6FC">does more computation</text>
+<text x="390" y="366" font-size="28" fill="#F0F6FC">help?</text>
+<line x1="390" y1="389" x2="696" y2="389" stroke="#3D444D" stroke-width="2"/>
+<text x="390" y="424" font-size="26" font-weight="700" fill="#9198A1">Proof</text>
+<text x="390" y="459" font-size="28" font-weight="600" fill="#F0F6FC">On 3 of 9 tasks,</text>
+<text x="390" y="492" font-size="28" font-weight="600" fill="#F0F6FC">stopping early was</text>
+<text x="390" y="525" font-size="28" font-weight="600" fill="#F0F6FC">better</text>
+</g></svg>
